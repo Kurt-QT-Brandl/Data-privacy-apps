@@ -1,6 +1,6 @@
 # Mission
 
-Dieses Repo veröffentlicht die Datenschutzerklärungen der Android-Apps EzBudget (`com.curtisqt.ezbudget`) und EasyVocab (`com.curtisqt.EasyVocab`).
+Dieses Repo veröffentlicht die Datenschutzerklärungen der Android-Apps EzBudget (`com.curtisqt.ezbudget`), EasyVocab (`com.curtisqt.EasyVocab`) und Prüfungstrainer (`com.curtisapps.testexam`).
 
 `README.md` ist der Index: App, Paketname, Sprache, kanonische URL und das Datum aus der Datei.
 
