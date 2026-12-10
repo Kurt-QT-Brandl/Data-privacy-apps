@@ -14,7 +14,7 @@ Groß- und Kleinschreibung gehört zur URL. Die Ordner heißen `EzBudget/` und `
 
 | App | Kontakt in der Erklärung |
 | --- | --- |
-| EasyVocab | `your-contact-email@example.com` (Platzhalter in Abschnitt 12) |
+| EasyVocab | [curtis.qt.apps@gmail.com](mailto:curtis.qt.apps@gmail.com) |
 | EzBudget | [curtis.qt.apps@gmail.com](mailto:curtis.qt.apps@gmail.com) |
 | Prüfungstrainer | [curtis.qt.apps@gmail.com](mailto:curtis.qt.apps@gmail.com) |
 

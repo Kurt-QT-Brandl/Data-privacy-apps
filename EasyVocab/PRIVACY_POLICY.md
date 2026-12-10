@@ -74,6 +74,4 @@ If EasyVocab's data practices ever change — for example, if a future version a
 
 ## 12. Contact
 
-Questions about this policy or your data can be sent to `your-contact-email@example.com`.
-
-> **Placeholder** — replace with the support email you want listed on the Play Store before publishing.
+Questions about this policy or your data can be sent to [curtis.qt.apps@gmail.com](mailto:curtis.qt.apps@gmail.com).
