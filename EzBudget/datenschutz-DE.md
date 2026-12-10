@@ -4,7 +4,7 @@
 
 **Stand: 25. Juli 2026**
 
-Dieses Dokument ist veröffentlicht unter [github.com/Kurt-QT-Brandl/Data-privacy-apps/ezbudget/datenschutz-DE.md](https://github.com/Kurt-QT-Brandl/Data-privacy-apps/blob/main/ezbudget/datenschutz-DE.md). Eine englische Fassung finden Sie unter [dataprivacy.md](https://github.com/Kurt-QT-Brandl/Data-privacy-apps/blob/main/ezbudget/dataprivacy.md).
+Dieses Dokument ist veröffentlicht unter [github.com/Kurt-QT-Brandl/Data-privacy-apps/EzBudget/datenschutz-DE.md](https://github.com/Kurt-QT-Brandl/Data-privacy-apps/blob/main/EzBudget/datenschutz-DE.md). Eine englische Fassung finden Sie unter [dataprivacy.md](https://github.com/Kurt-QT-Brandl/Data-privacy-apps/blob/main/EzBudget/dataprivacy.md).
 
 Diese Datenschutzerklärung beschreibt, wie die Android-App **EzBudget** (Paketname `com.curtisqt.ezbudget`, im Folgenden "die App") mit Daten umgeht. Sie orientiert sich an den Anforderungen der Google-Play-Richtlinie ["Nutzerdaten"](https://support.google.com/googleplay/android-developer/answer/9859455?hl=de) sowie den zugehörigen Richtlinienthemen der Google Play Console.
 

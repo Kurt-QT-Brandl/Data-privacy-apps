@@ -1,5 +1,4 @@
 # Markdown link check and secret scan for the published privacy policies.
-# The two known ezbudget/ 404s are listed in lychee.toml until the owner updates those links.
 
 name: checks
 
